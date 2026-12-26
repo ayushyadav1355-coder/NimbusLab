@@ -9,7 +9,7 @@
 - **College:** ABES Engineering College, Ghaziabad
 - **Course:** Fundamental Cloud Computing (25VA302) — Cloud Hackathon 2026
 - **Problem Chosen:** Problem 1 — NimbusLab (Mini IaaS Console)
-- **Summary (≤ 15 words):** Multi-tenant simulated IaaS console with placement policies, live migration, event-log billing, and consolidation.
+- **Summary :** Multi-tenant simulated IaaS console with placement policies, live migration, event-log billing, and consolidation.
 
 ---
 
