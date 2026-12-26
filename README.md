@@ -132,9 +132,10 @@ Open `http://localhost:5173` (UI) and `http://localhost:5000/health` (health end
 
 ## 7. Important Links
 
-- **Live Deployed App:** 
-- **Health Endpoint:** 
-- **GitHub Repository:** 
+- **Live Deployed App:** https://nimbuslab-git-main-aywebserver.vercel.app
+- **Health Endpoint:** https://nimbuslab-git-main-aywebserver.vercel.app/health
+- **GitHub Repository:** https://github.com/ayushyadav1355-coder/NimbusLab
+- **Architecture Diagram:** https://github.com/ayushyadav1355-coder/NimbusLab/blob/main/docs/architecture.png
 - **Demo Video (2–3 min):** 
 
 ---
